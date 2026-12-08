@@ -1,7 +1,17 @@
 # town-story-skill
 
-An original Claude skill for planning short animated "town story" videos.
+An original Claude skill for planning short animated "In this town..." story videos: the rule, the script, the shot list, and the captions.
 
-Status: work in progress. The skill content has not been written yet.
+## What's included
 
-This repo does not include or copy any purchased material.
+- `SKILL.md`: how the skill works, the story structure, and the writing rules
+- `templates/script.md`: a timed script template
+- `templates/shot-list.md`: a shot list template
+
+## Scope
+
+This skill plans the story. It doesn't render video.
+
+## License and origin
+
+Written from scratch. It does not include or copy any purchased material.
