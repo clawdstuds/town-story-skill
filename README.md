@@ -8,6 +8,7 @@ An original Claude skill for planning short animated "In this town..." story vid
 - `templates/character-sheet.md`: a one-page character sheet template
 - `templates/script.md`: a timed script template
 - `templates/shot-list.md`: a shot list template
+- `templates/voiceover.md`: a voiceover script template with delivery notes
 
 ## Scope
 

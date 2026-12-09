@@ -41,6 +41,7 @@ When asked for a story, produce:
 4. Script, using the template in `templates/script.md`
 5. Shot list, using `templates/shot-list.md`
 6. Captions, one per line, in the order they appear
+7. Voiceover script, only if the user wants narration, using `templates/voiceover.md`
 
 ## Checks before delivering
 
