@@ -37,9 +37,10 @@ When asked for a story, produce:
 
 1. Title (under 6 words)
 2. Rule line
-3. Script, using the template in `templates/script.md`
-4. Shot list, using `templates/shot-list.md`
-5. Captions, one per line, in the order they appear
+3. Character sheets, one per character, using `templates/character-sheet.md`
+4. Script, using the template in `templates/script.md`
+5. Shot list, using `templates/shot-list.md`
+6. Captions, one per line, in the order they appear
 
 ## Checks before delivering
 

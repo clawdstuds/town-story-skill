@@ -5,6 +5,7 @@ An original Claude skill for planning short animated "In this town..." story vid
 ## What's included
 
 - `SKILL.md`: how the skill works, the story structure, and the writing rules
+- `templates/character-sheet.md`: a one-page character sheet template
 - `templates/script.md`: a timed script template
 - `templates/shot-list.md`: a shot list template
 
