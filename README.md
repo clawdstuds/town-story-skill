@@ -16,3 +16,5 @@ This skill plans the story. It doesn't render video.
 ## License and origin
 
 Written from scratch. It does not include or copy any purchased material.
+
+Licensed under the MIT License. See `LICENSE`.
