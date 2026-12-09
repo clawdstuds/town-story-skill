@@ -2,7 +2,7 @@
 
 **Title:** The Umbrella Rule
 **Rule:** In this town, everyone carries an umbrella, even on sunny days.
-**Length target:** 36 seconds
+**Length target:** 40 seconds
 **Location:** Town square, one bench, one fountain
 **Characters:**
 - **Mo**, the baker who never remembers his umbrella (trait: forgetful)

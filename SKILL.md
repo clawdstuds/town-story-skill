@@ -21,8 +21,28 @@ This skill covers planning and writing only: the idea, the script, the shot list
 1. **Rule (0-5 s):** "In this town, ..." States one rule the town follows.
 2. **Setup (5-12 s):** Introduce one character who is about to test the rule.
 3. **Escalation (12-28 s):** The character tries something. Each attempt is worse or funnier than the last. Use three beats, not more.
-4. **Twist (28-40 s):** The rule turns out to mean something different than the audience assumed.
-5. **Button (last 3 s):** One short line that ends the story. No moral spelled out.
+4. **Twist (28-36 s):** The rule turns out to mean something different than the audience assumed.
+5. **Button (36-40 s):** One short line that ends the story. No moral spelled out.
+
+These times are for a 40-second story, which is what the templates use.
+
+## Timing for other lengths
+
+For a different length, keep the same proportions and rescale every time slot in the templates:
+
+| Part | Share of total | 20 s | 30 s | 40 s | 45 s |
+|------|----------------|------|------|------|------|
+| Rule | 12% | 3 s | 4 s | 5 s | 5 s |
+| Setup | 18% | 3 s | 5 s | 7 s | 8 s |
+| Escalation (3 attempts) | 40% | 8 s | 12 s | 16 s | 18 s |
+| Twist | 20% | 4 s | 6 s | 8 s | 9 s |
+| Button | 10% | 2 s | 3 s | 4 s | 5 s |
+
+Rules for shorter stories:
+
+- Keep all three attempts, but make each one a single shot.
+- Cut character count first: use 2 or 3 characters under 30 seconds.
+- Recheck voiceover word counts at about 2.5 words per second after rescaling.
 
 ## Writing rules
 
